@@ -14,6 +14,8 @@ text here
 
 ## Implementation: Cloud Environment
 
+![Architecture Sketch](https://sayers.cloud/images/default/600/architecture01.png)  ![Provisioning Sketch](https://sayers.cloud/images/default/600/provisioning01.png)
+
 text goes here
 
 ## Implementation: Simple Simulated device
