@@ -14,7 +14,7 @@ text here
 
 ## Implementation: Cloud Environment
 
-![Architecture Sketch](https://sayers.cloud/images/default/600/architecture01.png)  ![Provisioning Sketch](https://sayers.cloud/images/default/600/provisioning01.png)
+![Architecture Sketch](https://sayers.cloud/images/default/400/architecture01.png)  ![Provisioning Sketch](https://sayers.cloud/images/default/400/provisioning01.png)
 
 text goes here
 
