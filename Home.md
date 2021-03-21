@@ -2,7 +2,11 @@
 
 # Embedded Air Quality Monitor
 
-body text goes here...
+Welcome to my solution for the Software IoT Engineer Coding Challenge. This was a great little project and I really enjoyed it. I got the opportunity to implement some of the ideas I’ve been working on for Linux based IoT devices and also implemented ‘Digital Twin’ functionality from Azure IoT Hub for the first time.
+
+Not much to see as far as screenshots, as both the cloud and device modules do most there work in the console, but I’m looking forward to demonstrating the functionality and running through the code.
+
+Thanks again for the opportunity, Jon.
 
 ## The Business Case
 
