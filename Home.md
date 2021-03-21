@@ -4,7 +4,7 @@
 
 body text goes here...
 
-## Business Case
+## The Business Case
 
 text here
 
