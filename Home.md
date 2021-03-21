@@ -25,4 +25,4 @@ text goes here
 
 text goes here
 
-[IoT Cloud Server](https://sayers.cloud/msc-iot/modules/lg202)
+[IoT Cloud Server Project](https://sayers.cloud/msc-iot/modules/lg202)
