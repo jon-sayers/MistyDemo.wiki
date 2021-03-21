@@ -21,7 +21,7 @@ text goes here
 
 ## Implementation: Simple Simulated device
 
-![.Net Core Embedded App](https://sayers.cloud/images/default/400/kioskapppt1.png)
+![.Net Core Embedded App](https://sayers.cloud/images/default/300/kioskapppt1.png)
 
 text goes here
 
