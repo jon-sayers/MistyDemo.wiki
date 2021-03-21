@@ -49,4 +49,3 @@ If you could now please forget my earlier case for using Microcontrollers and a 
 
 The diagram above shows an application design I have been working on to run .Net Core apps on a Raspberry Pi. Including an HTML Kiosk running on a connected screen. I’m currently writing about this [here](https://sayers.cloud/ramblings/net_core_pi) (under construction). For this proof of concept, I will use this pattern, but we are concentrating on the CLOUD, SERIAL and BROKER components. However, the remaining components illustrate how we could easily expand upon this to create a more capable application.
 
-[IoT Cloud Server Project](https://sayers.cloud/msc-iot/modules/lg202)
