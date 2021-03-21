@@ -12,7 +12,7 @@ Thanks again for the opportunity, Jon.
 
 An IoT device that measures air quality is obviously very useful, and the data saved to the cloud would be valuable. An obvious addition would be to include a BME280 sensor, which measures Barometric Pressure, Relative Humidity and Temperature. This would give us more data points and help to predict when air quality might be bad.
 
-To progress this proof of concept towards an MVP we would need to address standard IoT device features, such as initial network connection and cloud onboarding, also, issues around security.
+To progress this proof of concept towards an MVP we would need to address standard IoT device features, such as initial network connection, cloud onboarding and issues around operating system security.
 
 An enclosure for the device would also need to be designed and prototyped.
 
