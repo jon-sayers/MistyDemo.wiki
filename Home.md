@@ -4,6 +4,12 @@
 
 body text goes here...
 
+## Business Case
+
+text here
+
+### Microcontroller based solution?
+
 ## Implementation: Cloud Environment
 
 text goes here
