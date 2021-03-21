@@ -21,10 +21,8 @@ text goes here
 
 ## Implementation: Simple Simulated device
 
-![.Net Core Embeded App](https://sayers.cloud/images/default/400/kioskapppt1.png)
+![.Net Core Embedded App](https://sayers.cloud/images/default/400/kioskapppt1.png)
 
 text goes here
 
-![Wezmondo System Screenshot](https://sayers.cloud/images/default/600/screenwide_devices.png)
-
-[IoT Cloud Server Screenshot](https://sayers.cloud/msc-iot/modules/lg202)
+[IoT Cloud Server](https://sayers.cloud/msc-iot/modules/lg202)
