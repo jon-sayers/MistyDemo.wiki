@@ -19,9 +19,17 @@ text here
 ## Implementation: Cloud Environment
 
 [![Architecture Sketch](https://sayers.cloud/images/default/400/architecture01.png)](https://github.com/jon-sayers/MistyDemo/wiki/Architecture-Sketch)  [![Provisioning Sketch](https://sayers.cloud/images/default/400/provisioning01.png)](https://github.com/jon-sayers/MistyDemo/wiki/Provisioning-Sketch) 
-  
 
-text goes here
+As you can see from my sketches above, I chose to implement the solution in Azure. I’ve been using Azure for years and I am familiar with most of the offerings. I implemented Stage 1 above on a live IoT Hub, but the Azure Function is running in Emulator on my local machine during testing.
+
+The function has an output value for Cosmos Database, which isn’t strictly ‘cold storage’ but it enables me to test the system and could easily be swapped out to other solutions such as an Azure Storage Account. I altered the standard .Net Core Function structure to include a Startup class. This enables us to inject functionality into the function so going forward we can easily expand the features, for example, we could add an HTTP Client that verified the incoming message hash against the devices account details.
+
+The function triggers an IoT Hub Function that sends data to the device. This is currently simulated using the number of received messages as a trigger. A list of the last 100 received messages is stored in a local object and is an example of how you could decide to trigger the warning. Alternatively, a call to the Cosmos Database could be used.
+
+The Device Twin in the IoT Hub has been amended to include Frequency and Alerts, these are passed to the device whenever saved in the portal or programmatically. Rather than just parsing a threshold for the sensor readings, I have included basic rules to evaluate. This enables far more flexibility when controlling the device from the twin.
+
+This proof of concept shows the basic required functionality and offers a framework to expand this further. The Stage 2 deployment sketched out above is one example of how the system could be expanded to offer far greater insight.
+
 
 ## Implementation: Simple Simulated device
 
