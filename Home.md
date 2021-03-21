@@ -39,6 +39,8 @@ This proof of concept shows the basic required functionality and offers a framew
 
 The onboarding sketch above shows the basic process for onboarding the device, both into the application and the cloud environment. The first three steps using the Web App enable us to collect and set secrets and salts to ensure we can authenticate the source and content of all messages going forward. It would be worth considering a Cryptographic Co-Processor such as the ATECC608 to provide a truly unique ID and cryptographic functionality.
 
+For now, I've implemented the Cosmos DB functionality into an existing project, so we can view the results in a WebApp I previously developed.
+
 ##
 
 ![.Net Core Embedded App](https://sayers.cloud/images/default/300/kioskapppt1.png)
