@@ -4,5 +4,13 @@
 
 body text goes here...
 
+## Implementation: Cloud Environment
+
+text goes here
+
+## Implementation: Simple Simulated device
+
+text goes here
+
 ![Wezmondo System Screenshot](https://sayers.cloud/images/default/600/screenwide_devices.png)
 
