@@ -16,9 +16,10 @@ text here
 
 text here
 
-## Implementation: Cloud Environment
 
 [![Architecture Sketch](https://sayers.cloud/images/default/400/architecture01.png)](https://github.com/jon-sayers/MistyDemo/wiki/Architecture-Sketch)  [![Provisioning Sketch](https://sayers.cloud/images/default/400/provisioning01.png)](https://github.com/jon-sayers/MistyDemo/wiki/Provisioning-Sketch) 
+
+## Implementation: Cloud Environment
 
 As you can see from my sketches above, I chose to implement the solution in Azure. I’ve been using Azure for years and I am familiar with most of the offerings. I implemented Stage 1 above on a live IoT Hub, but the Azure Function is running in Emulator on my local machine during testing.
 
