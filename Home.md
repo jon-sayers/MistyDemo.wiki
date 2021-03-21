@@ -14,7 +14,7 @@ text here
 
 ### Microcontroller based solution?
 
-text here
+If the final scope of this project goes no further than the functionality outline in the brief, then the first question that comes to mind is: Why use a Linux bases Single Board Computer? Many Microcontrollers can handle this functionality from a simple C++ sketch thus eliminating many of the issues involved in securing an entire operating system for commercial distribution. Smaller form factor, lower energy, faster reboot, cheaper… there would be lots of reasons to consider this approach.
 
 
 [![Architecture Sketch](https://sayers.cloud/images/default/400/architecture01.png)](https://github.com/jon-sayers/MistyDemo/wiki/Architecture-Sketch)  [![Provisioning Sketch](https://sayers.cloud/images/default/400/provisioning01.png)](https://github.com/jon-sayers/MistyDemo/wiki/Provisioning-Sketch) 
