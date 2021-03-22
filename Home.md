@@ -51,3 +51,11 @@ If you could now please forget my earlier case for using Microcontrollers and a 
 
 The diagram above shows an application design I have been working on to run .Net Core apps on a Raspberry Pi. Including an HTML Kiosk running on a connected screen. I’m currently writing about this [here](https://sayers.cloud/ramblings/net_core_pi) (under construction). For this proof of concept, I will use this pattern, but we are concentrating on the CLOUD, SERIAL and BROKER components. However, the remaining components illustrate how we could easily expand upon this to create a more capable application.
 
+.Net Core is a powerful and robust option for IoT Edge Development, as well as running natively on Linux it can be containerised. Azure IoT Edge would be another option for this solution and may become suitable if more functionality is required, currently, I would say it would be overkill.
+The ConcurrentQueue of Readings in the MQueue class, which is available to both the Hosted Services (MSensorService and MHubService), means the reading and sending can run independently, mitigating any temporary lack of internet connection.
+
+My favourite feature is the ability to control alerts by evaluating parameterized SQL statements sent as rules from the device twin. This functionality could be expanded to include additional environmental variables such as Date and Time.
+
+There really is a barebones proof of concept, that with some normalisation could become a good starting point for any Linux based IoT Sensor. 
+
+I've really enjoyed this challenge, thanks, Jon
