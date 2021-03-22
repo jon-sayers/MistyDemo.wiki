@@ -58,4 +58,4 @@ My favourite feature is the ability to control alerts by evaluating parameterize
 
 There really is a barebones proof of concept, that with some normalisation could become a good starting point for any Linux based IoT Sensor. 
 
-I've really enjoyed this challenge, thanks, Jon
+
