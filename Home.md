@@ -56,6 +56,6 @@ The ConcurrentQueue of Readings in the MQueue class, which is available to both 
 
 My favourite feature is the ability to control alerts by evaluating parameterized SQL statements sent as rules from the device twin. This functionality could be expanded to include additional environmental variables such as Date and Time.
 
-There really is a barebones proof of concept, that with some normalisation could become a good starting point for any Linux based IoT Sensor. 
+This really is a barebones proof of concept, that with some normalisation could become a good starting point for any Linux based IoT Sensor. 
 
 
