@@ -1,6 +1,6 @@
 ## Challenge Links
 
-[Jon Sayers - CV](https://sayers.cloud/documents/default/gsecyikm9xkokj5vbalk2akkdvo/j_sayers_cv.pdf)
+[Jon Sayers - CV](https://sayers.cloud/documents/default/tc-l4468k_abifrrh6hzoidqow0/jsayers_cv.pdf)
 
 [Data Output API](https://sayersdev.azurewebsites.net/api/data/6/10)
 
